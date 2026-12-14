@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinayaka Traders gate pass</title>
+<meta name="claude:search" content="A fillable, printable rice gate pass for a trading business, laid out like a printed office form with a yellow, maroon and navy header like the shop's card, boxed fields and an items table. A person types in the pass details, vehicle number and goods, adds item rows, and prints it. Also called a gate pass, delivery pass, outward pass or goods exit slip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf3c2,#1c1012);--paper:#fff;--ink:#14123a;--blue:#b0282c;--line:#2b2a86;--soft:#fff8cf;--mute:#5a5878}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:light-dark(#0b1020,#e8ecff);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.bar{max-width:900px;margin:0 auto;padding:20px 16px 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.bar h1{font:600 22px/1.2 "Space Grotesk",sans-serif;margin:0}
+.bar p{margin:2px 0 0;font-size:14px;color:light-dark(#566080,#a8b0d0)}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1.5px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:light-dark(#b0282c,#ff9a8f);border-color:light-dark(#b0282c,#ff9a8f)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ff9f1c;outline-offset:2px}
+
+.sheet{max-width:900px;margin:8px auto 40px;background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:0 10px 40px rgba(10,20,60,.18)}
+.head{background:radial-gradient(ellipse at 50% 55%,#fffbe0,#fbf296 70%);color:#2b2a86;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 22px 0;text-align:center}
+.head .co .nm{color:#b0282c;font-size:clamp(28px,5.4vw,48px);font-weight:700;letter-spacing:0;text-shadow:1px 1px 0 #fff}
+.head .tag{font:700 17px/1.3 Inter,sans-serif;color:#2b2a86;margin-top:4px}
+.head .cell{width:58px;font:700 14px/1.3 Inter,sans-serif;color:#2b2a86;text-align:right;align-self:start}
+.head .band{grid-column:1/-1;background:#b0282c;color:#fff;font:600 14px/1.45 Inter,sans-serif;margin:12px -22px 0;padding:8px 22px}
+.logo{width:58px;height:58px;border-radius:50%;background:#b0282c;color:#fff;display:grid;place-items:center;font:700 22px "Space Grotesk",sans-serif}
+.co{font:700 clamp(24px,4.4vw,38px)/1.05 "Space Grotesk",sans-serif;letter-spacing:.5px}
+.co small{display:block;font:400 13px/1.5 Inter,sans-serif;opacity:.9;margin-top:4px;letter-spacing:0}
+.co small input{color:#fff;border-bottom-color:rgba(255,255,255,.5);font-size:14px;max-width:100%}.co small input::placeholder{color:rgba(255,255,255,.7)}
+.copy{text-align:right;font-size:13px}
+.copy select{font:600 14px Inter,sans-serif;background:#fff;color:var(--blue);border:1.5px solid var(--blue);border-radius:6px;padding:8px;min-height:40px}
+.title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px 22px;border-bottom:2px solid var(--line);background:var(--soft)}
+.title h2{color:var(--blue);margin:0;font:700 22px/1.1 "Space Grotesk",sans-serif}
+.kind{display:flex;gap:14px;font-weight:600;font-size:15px}
+.kind label{display:flex;gap:6px;align-items:center;cursor:pointer;min-height:36px}
+.kind input{width:18px;height:18px;accent-color:var(--blue)}
+
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--line)}
+.key div{padding:10px 22px;border-right:1px solid var(--line)}
+.key div:last-child{border-right:0}
+.key .veh{background:#fff1a0}
+.key .pno{padding:0;border:0;background:none}
+.pno{display:flex;align-items:baseline;gap:1px}.pno span{font:700 20px "Space Grotesk",sans-serif;white-space:nowrap}.pno input{width:auto;flex:1;min-width:4.5em}
+.key label{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.key input{font:700 20px "Space Grotesk",sans-serif;border:0;padding:2px 0}
+.key .veh input{font-size:24px;text-transform:uppercase;letter-spacing:1px}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.f{display:grid;grid-template-columns:9.5em minmax(0,1fr);align-items:center;gap:8px;padding:7px 22px;border-bottom:1px solid #c9cfe6}
+.grid .f:nth-child(odd){border-right:1px solid #c9cfe6}
+.f.wide{grid-column:1/-1;border-right:0!important}
+.f span{font-size:13px;color:var(--mute);font-weight:600}
+input,select{font:16px Inter,sans-serif;color:inherit;background:transparent}
+input{width:100%;border:0;border-bottom:1px dotted #9aa3c4;padding:4px 2px}
+.ret{display:none}.isret .ret{display:grid}
+
+table{width:100%;border-collapse:collapse;font-size:15px}
+.items{border-top:2px solid var(--line)}
+th{background:var(--line);color:#fff;font:600 13px Inter,sans-serif;text-align:left;padding:8px 10px}
+td{border-bottom:1px solid #c9cfe6;border-right:1px solid #c9cfe6;padding:2px 8px}
+td:last-child{border-right:0}
+td input{border:0}
+.n{width:3.2em;text-align:center;color:var(--mute)}
+.n{width:2.6em}th.t{width:11.5em}.u{width:5.8em}.q{width:7.6em}.w{width:6.8em}.r{width:10em}
+th,tfoot td,td.u,td.q,td.w,td.r,.amtv{white-space:nowrap}
+.u,.q,.w,.r,.amtv{text-align:right;padding-right:12px}.q input,.r input{text-align:right}
+td.x,th.x{width:88px;padding:2px 6px;text-align:center}
+td.x button{background:#fff;border:1.5px solid #b42318;color:#b42318;min-height:34px;padding:0 10px;font-size:13px;border-radius:6px}
+.rowtools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 22px}.rowtools .panel{max-width:900px;margin:0 auto 12px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;background:light-dark(#fff,#151a2e);border:2px solid var(--blue);border-radius:10px}.panel[hidden]{display:none}.panel input{width:5.5em;border:1.5px solid #9aa3c4;border-radius:6px;padding:6px 8px;margin:0 4px}#kgMsg{color:#b42318;font-size:14px}
+td select{width:100%;border:0;font:16px Inter,sans-serif;padding:6px 2px;min-height:40px}
+.add{margin:0}
+#undo[hidden]{display:none}
+tfoot td{font-weight:700;background:var(--soft);padding:9px 8px}
+tr.hrow td{padding:9px 8px;font-weight:600}tr.hrow td.w,tr.hrow td.r{text-align:right;padding-right:12px}
+tr.sub td{font-weight:600;background:var(--paper)}
+tr.amt td{font-size:17px;color:var(--blue);border-top:2px solid var(--line)}.amtv{white-space:nowrap}
+.panel{max-width:900px;margin:0 auto 12px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;background:light-dark(#fff,#151a2e);border:2px solid var(--blue);border-radius:10px}.panel[hidden]{display:none}.panel input{width:5.5em;border:1.5px solid #9aa3c4;border-radius:6px;padding:6px 8px;margin:0 4px}#kgMsg{color:#b42318;font-size:14px}
+td select{width:100%;border:0;font:16px Inter,sans-serif;padding:6px 2px;min-height:40px}
+.add{margin:10px 22px;min-height:40px}
+.words{padding:6px 22px 12px;font-size:14px;color:var(--mute)}
+
+.sign{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--line)}
+.sign div{border-right:1px solid var(--line);padding:56px 10px 10px;text-align:center;font-size:13px;font-weight:600}
+.sign div:last-child{border-right:0}
+.sign div b{display:block;border-top:1px solid var(--line);padding-top:6px}
+.sign div small{display:block;font-weight:400;color:var(--mute)}
+.rules{border-top:2px solid var(--line);padding:10px 22px 14px;font-size:13px;color:#2b3350;background:var(--soft)}
+.rules ol{margin:4px 0 0;padding-left:18px}
+.note{max-width:900px;margin:-28px auto 40px;padding:0 16px;font-size:13px;color:light-dark(#566080,#a8b0d0)}
+
+@media(max-width:640px){
+ .head{grid-template-columns:auto minmax(0,1fr)}.copy{grid-column:1/-1;text-align:left}
+ .key{grid-template-columns:minmax(0,1fr)}.key div{border-right:0;border-bottom:1px solid var(--line)}
+ .grid{grid-template-columns:minmax(0,1fr)}.grid .f{border-right:0}
+ .f{grid-template-columns:minmax(0,1fr)}
+ .sign{grid-template-columns:repeat(2,minmax(0,1fr))}.sign div{border-bottom:1px solid var(--line)}
+ .u,.n{width:auto}
+}
+/* blessing line */
+.bl{font:800 clamp(15px,2.6vw,20px)/1.2 Arial,Helvetica,sans-serif;color:#2b2a86;letter-spacing:.5px;margin-bottom:4px}
+.om{display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:50%;background:#e8622c;color:#fff;font-size:.9em;line-height:1;vertical-align:-.15em;margin:0 .15em;font-family:"Nirmala UI","Mangal","Noto Sans Devanagari",sans-serif}
+.om svg{width:66%;height:66%;fill:currentColor;display:block}
+.bw .om{border:1.5px solid #000}
+.rc .bl{font:900 13px/1.25 Arial,Helvetica,sans-serif;color:#000;letter-spacing:.3px;margin-bottom:3px}
+.rc .om{background:#fff!important;color:#000!important;border:1.5px solid #000}
+.pp .bl{font-size:13px;text-align:center;padding:4px 0;border-bottom:1.5px solid #000;margin:0}
+/* pass register */
+.reg{max-width:900px;margin:0 auto 40px;padding:16px;background:light-dark(#fff,#151a2e);color:light-dark(#14123a,#e8ecff);border:2px solid var(--line);border-radius:10px}
+.rh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 20px}
+.rh h3{font:600 20px/1.2 "Space Grotesk",sans-serif;margin:0}.rh p{margin:2px 0 0;font-size:14px;color:light-dark(#566080,#a8b0d0);max-width:52ch}
+.rf{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 8px;font-size:14px;font-weight:600}
+.rf input{border:1.5px solid #9aa3c4;border-radius:6px;padding:8px 10px;min-height:44px;width:auto}
+.rf #regq{flex:1 1 240px}
+.rf label{display:flex;align-items:center;gap:6px}
+.rs{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;margin:6px 0 10px}.rs b{font:700 18px "Space Grotesk",sans-serif}
+.scroll{overflow-x:auto}
+.rt{font-size:14px;min-width:720px}.rt td{padding:7px 8px;vertical-align:top}.rt td:nth-child(-n+3){white-space:nowrap}.rt .num{text-align:right;white-space:nowrap}
+.rt td.ac{white-space:nowrap;text-align:right}.rt td.ac button{min-height:36px;padding:0 10px;font-size:13px;margin-left:4px}
+.rt td.ac .del{background:transparent;color:light-dark(#b42318,#ff9a8f);border-color:light-dark(#b42318,#ff9a8f)}
+.rt .em td{text-align:center;color:light-dark(#566080,#a8b0d0);padding:18px}
+.rmsg{font-size:14px;margin:8px 0 0;min-height:1.4em}
+/* printed format */
+#copies{display:none}
+.pv{display:none;max-width:900px;margin:0 auto 40px;padding:0 16px}
+.pv h3{font:600 18px/1.2 "Space Grotesk",sans-serif;margin:0 0 4px}.pv>p{margin:0 0 10px;font-size:14px;color:light-dark(#566080,#a8b0d0)}
+#print{background:#fff;color:#000;padding:16px;border:1px solid #c9cfe6;overflow-x:auto}
+.pp{font:12px/1.35 Inter,Arial,sans-serif;color:#000;border:1.5px solid #000;width:100%;min-width:620px}
+.pp table{font-size:12px}
+.pp th,.pp td{border:1px solid #000;padding:4px 6px;background:none;color:#000;font-weight:400;text-align:left}
+.pp th{font-weight:700}
+.pp .ph{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;border-bottom:1.5px solid #000;padding:8px 10px}
+.pp .ph h4{margin:0;font:700 22px/1 "Space Grotesk",Arial,sans-serif;letter-spacing:1px}
+.pp .ph small{display:block;margin-top:3px}
+.pp .cp{border:1.5px solid #000;padding:3px 8px;font-weight:700;font-size:11px}
+.pp .pb{display:block;width:100%;height:auto;max-height:30mm;object-fit:contain;background:#fbf296;border-bottom:1.5px solid #000}
+.pp .tt{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:14px;letter-spacing:2px;padding:4px 10px;border-bottom:1.5px solid #000;background:#b0282c;color:#fff}
+.pp .tt .cp{border:0;padding:0;font-size:11px;letter-spacing:1px}
+.pp .big,.pp th{color:#2b2a86}
+.pp .meta{width:100%;border-collapse:collapse}
+.pp .meta td{border-width:0 1px 1px 0;width:25%}
+.pp .meta td:nth-child(odd){font-weight:700;width:16%;white-space:nowrap}
+.pp .meta tr td:last-child{border-right:0}
+.pp .big{font:700 16px "Space Grotesk",Arial,sans-serif;letter-spacing:.5px}
+.pp .it{width:100%;border-collapse:collapse}
+.pp .it th,.pp .it td{border-width:0 1px 1px 0}.pp .it tr>*:last-child{border-right:0}
+.pp .it .c{text-align:center;width:3em}.pp .it .num{text-align:right;width:6.5em}
+.pp .it td{height:22px}
+.pp .it tfoot td{font-weight:700}
+.pp .sg{border-top:1px solid #000;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pp .sg div{border-right:1px solid #000;padding:32px 6px 5px;text-align:center;font-weight:700;font-size:11px}
+.pp .sg div:last-child{border-right:0}
+.pp .ft{border-top:1px solid #000;padding:3px 8px;font-size:10px}
+.cut{border-top:1.5px dashed #000;margin:14px 0;position:relative;height:0}
+.cut span{position:absolute;left:50%;top:-9px;transform:translateX(-50%);background:#fff;padding:0 8px;font-size:10px;color:#000}
+/* POS receipt (80 mm thermal roll, 72 mm print width) */
+#pos{display:none}
+.psize{display:flex;gap:4px;align-items:center;font-size:14px;font-weight:600}
+.psize input{width:18px;height:18px;accent-color:var(--blue)}
+.psize label{white-space:nowrap;display:flex;align-items:center;gap:4px;min-height:44px;padding:0 6px;cursor:pointer}
+.posv{display:none;max-width:900px;margin:0 auto 40px;padding:0 16px}
+body.pos .posv{display:block}
+.pvh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px;margin-bottom:10px}
+.pvh h3{font:600 20px/1.2 "Space Grotesk",sans-serif;margin:0}.pvh p{margin:2px 0 0;font-size:14px;color:light-dark(#566080,#a8b0d0);max-width:46ch}
+.cps{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font-size:14px;font-weight:600}
+.cps label{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 8px;cursor:pointer}.cps input{width:18px;height:18px;accent-color:var(--blue)}
+.roll{background:light-dark(#efe7b4,#2a1d20);border-radius:10px;padding:20px 12px;display:flex;justify-content:center;overflow-x:auto}
+.roll .rc{box-shadow:0 3px 14px rgba(0,0,0,.25);flex:none}
+.rc{width:72mm;margin:0 auto;padding:3mm 2.5mm 4mm;background:#fff;color:#000;font:12px/1.35 Arial,Helvetica,sans-serif}
+.rc *{color:#000}
+.rc .c{text-align:center}
+.rc .nm{display:block;font:900 19px/1.1 Arial,Helvetica,sans-serif;letter-spacing:.3px}
+.rc .tg{font-weight:700;font-size:12px;margin-top:2px}
+.rc .ad{font-size:10px;line-height:1.3;margin-top:3px}
+.rc hr{border:0;border-top:1px dashed #000;margin:6px 0}
+.rc hr.s{border-top:2px solid #000}
+.rc .ttl{display:flex;justify-content:space-between;align-items:center;border:2px solid #000;padding:3px 6px;margin:7px 0 6px;font-weight:900;font-size:13px}
+.rc .ttl span+span{font-size:11px}
+.rc .two{display:flex;justify-content:space-between;align-items:end;gap:6px}.rc .two>div{white-space:nowrap}
+.rc small{display:block;font-size:10px}
+.rc .lg{font:900 22px/1.05 Arial,Helvetica,sans-serif}
+.rc .rt{text-align:right}.rc .rt b{font-size:14px}
+.rc .vb{border:2px solid #000;text-align:center;padding:3px 4px 4px;margin:6px 0}
+.rc .vb b{display:block;font:900 23px/1.1 Arial,Helvetica,sans-serif;letter-spacing:1.5px}
+.rc .kv{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:2px 6px;font-size:12px}
+.rc .kv b{font-weight:700;overflow-wrap:anywhere}
+.rc .ih{display:flex;justify-content:space-between;font-weight:900;font-size:11px;border-bottom:1px solid #000;padding-bottom:2px;margin-bottom:3px}
+.rc .it{padding:3px 0;border-bottom:1px dotted #000}
+.rc .it .a{font-weight:700;font-size:12.5px;overflow-wrap:anywhere}
+.rc .it .b{display:flex;justify-content:space-between;gap:6px;font-size:11.5px}
+.rc .it .b b{white-space:nowrap}
+.rc .tr{display:flex;justify-content:space-between;gap:6px;padding:1px 0;font-size:12.5px}
+.rc .tr b{white-space:nowrap}
+.rc .fin{display:flex;justify-content:space-between;gap:6px;font:900 17px/1.2 Arial,Helvetica,sans-serif;border-top:2px solid #000;border-bottom:2px solid #000;padding:4px 0;margin-top:4px}
+.rc .wd{font-size:10.5px;font-style:italic;margin-top:4px}
+.rc .sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:22px;text-align:center;font-size:10px;font-weight:700}
+.rc .sg div{border-top:1px solid #000;padding-top:3px}
+.rc .ft{font-size:9.5px;text-align:center;margin-top:8px;line-height:1.3}
+.rc .emp{text-align:center;font-size:11px;padding:6px 0}
+@media print{
+ body.pos #copies{display:none!important}
+ body.pos #pos{display:block!important}
+ body.pos .rc{page:pos;break-after:page;margin:0 auto}
+ body.pos .rc:last-child{break-after:auto}
+}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff}
+ .bar,#settings,.rowtools,td.x,th.x,.note,.pv,.posv,.reg,#pass{display:none!important}
+ #copies{display:block!important}#copies .sheet{break-inside:avoid;page-break-inside:avoid;break-after:page;page-break-after:always;margin:0;zoom:var(--fit,1)}#copies .sheet:last-child{break-after:auto;page-break-after:auto}
+ .bw,.bw *{color:#000!important;background:#fff!important;border-color:#000!important;text-shadow:none!important;box-shadow:none!important}
+ .bw .logo{border:2px solid #000}.bw .head .band{border-top:1.5px solid #000;border-bottom:1.5px solid #000}.bw thead th{border-bottom:1.5px solid #000;font-weight:700}
+ .sheet{margin:0;box-shadow:none;max-width:none}
+ .head,.key .veh,th,.title,.rules,tfoot td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ input{border-bottom-color:transparent;font-size:14px}
+ .f{grid-template-columns:7.5em minmax(0,1fr);padding:6px 14px}.f span{font-size:11px}
+ .key div{padding:8px 14px}.key input{font-size:17px}.key .veh input{font-size:20px}.key .pno{padding:0}
+ input::-webkit-calendar-picker-indicator{display:none}
+ input::placeholder{color:transparent!important}
+ td select{appearance:none;font-size:14px;min-height:0;padding:2px}
+ th.t{width:8.5em}
+ .bw input{border-bottom-color:transparent!important}
+ .copy select{appearance:none;padding:6px 10px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+ <div><h1>Gate pass</h1><p>Type straight into the pass, then press Print (or Ctrl+P). For the POS printer, pick it in the print dialog with margins set to None, scale 100% and headers and footers off.</p></div>
+ <div class="tools"><button id="prn" type="button">Print</button><button class="ghost" id="blank">New pass (next no.)</button><button class="ghost" id="edit">Edit fixed values</button><span class="psize">Print on: <label><input type="radio" name="psz" value="pos" checked> POS 80 mm</label><label><input type="radio" name="psz" value="a4"> A4</label></span></div>
+</div>
+<form class="panel" id="settings" hidden>
+ <b>Fixed values</b>
+ <label>Normal rice <input id="kgN" type="number" step="0.1" min="0" inputmode="decimal"> kg per bag</label>
+ <label>Basmati rice <input id="kgB" type="number" step="0.1" min="0" inputmode="decimal"> kg per bag</label>
+ <label>Hamali ₹ <input id="kgH" type="number" step="0.01" min="0" inputmode="decimal"> per QTS</label>
+ <div class="tools"><button>Save</button><button type="button" class="ghost" id="kgReset">Reset to 26 / 30 / 17.5</button><button type="button" class="ghost" id="kgCancel">Cancel</button></div>
+ <span id="kgMsg" role="status"></span>
+</form>
+
+<form class="sheet" id="pass" autocomplete="off">
+ <div class="head">
+  <div class="logo">VT</div>
+  <div class="co"><div class="bl">RADHA SOAMI<br>Hari <span class="om" role="img" aria-label="Om"><svg viewBox="79 -992 891 980" aria-hidden="true"><path transform="scale(1,-1)" d="M535 950Q535 968 546.5 980.0Q558 992 576 992Q594 992 606.0 979.5Q618 967 618 950Q618 932 606.0 920.0Q594 908 576 908Q558 908 546.5 920.0Q535 932 535 950ZM372 920H440Q440 891 455.5 865.0Q471 839 501.5 822.5Q532 806 576 806Q619 806 649.5 822.5Q680 839 695.5 865.0Q711 891 711 920H779Q779 871 756.0 831.0Q733 791 687.5 767.5Q642 744 576 744Q510 744 464.0 767.5Q418 791 395.0 831.0Q372 871 372 920ZM970 439V303Q970 164 909.0 94.5Q848 25 716 25Q676 25 618 35V105Q668 97 702 97Q806 97 847.5 148.5Q889 200 889 305V449Q889 530 863.0 572.5Q837 615 775 615Q717 615 691.0 580.5Q665 546 665 488Q665 390 622.0 348.0Q579 306 484 306H482Q506 264 506 211Q506 121 449.5 66.5Q393 12 301 12Q236 12 185.5 37.5Q135 63 107.0 109.0Q79 155 79 215H158Q158 158 196.5 121.0Q235 84 296 84Q357 84 392.5 121.0Q428 158 428 219Q428 271 393.0 310.0Q358 349 287 349H248V420H287Q349 420 383.0 455.0Q417 490 417 538Q417 595 381.5 628.5Q346 662 292 662Q237 662 201.0 631.0Q165 600 165 548H87Q87 632 144.5 682.5Q202 733 293 733Q382 733 438.0 682.5Q494 632 494 549Q494 488 462.5 445.0Q431 402 371 388V385Q396 380 412 372H472Q530 372 558.5 398.0Q587 424 587 489Q587 583 631.0 634.5Q675 686 775 686Q879 686 924.5 624.0Q970 562 970 439Z"/></svg></span> Shanthi</div><div class="nm">M/s. Vinayaka Traders</div><div class="tag">Rice Wholesale &amp; Retail Merchants</div></div>
+  <div class="cell" aria-hidden="true"></div>
+  <div class="band">H.No. 8-8-610/1, Shop No. 1 &amp; 2, Srinivasa Nagar Colony,<br>Lingojiguda (Vill.), Saroornagar Mdl., R. R. Dist, Hyd - 500035, TG.</div>
+ </div>
+
+ <div class="title">
+  <h2>Rice gate pass · Outward</h2>
+  <div class="copy"><select id="copy" aria-label="Copy"><option>Office copy</option><option>Party copy</option></select></div>
+  </div>
+
+ <div class="key">
+  <div><label for="no">Gate pass / invoice no.</label><div class="pno"><span id="pre"></span><input id="no" inputmode="numeric"></div></div>
+  <div><label for="date">Date</label><input id="date" type="date"></div>
+  <div class="veh"><label for="veh">Vehicle no.</label><input id="veh" placeholder="AB 12 CD 3456"></div>
+ </div>
+
+ <div class="grid" id="fields"></div>
+
+ <div class="items">
+  <table>
+   <thead><tr><th class="n">#</th><th class="t">Rice type</th><th>Rice brand</th><th class="u">Bag (kg)</th><th class="q">No. of bags</th><th class="w">QTS</th><th class="r">Rate / QTS (₹)</th><th class="x"></th></tr></thead>
+   <tbody id="rows"></tbody>
+   <tbody><tr class="hrow"><td class="n" id="hn">3</td><td>Hamali</td><td></td><td class="u"></td><td class="q"></td><td class="w" id="hq"></td><td class="r" id="hr"></td><td class="x"></td></tr></tbody>
+   <tfoot><tr><td></td><td>Total (rice)</td><td></td><td></td><td id="tot">0</td><td id="wt" class="w">0</td><td></td><td class="x" id="mt"></td></tr><tr class="sub"><td></td><td colspan="5">Rice amount (QTS × rate)</td><td id="amt" class="amtv"></td><td class="x"></td></tr><tr hidden><td id="hamL"></td><td id="ham"></td></tr><tr class="amt"><td></td><td colspan="5">Final amount</td><td id="fin" class="amtv"></td><td class="x"></td></tr></tfoot>
+  </table>
+  <div class="rowtools"><button type="button" class="add ghost" id="addrow">Add item</button><button type="button" class="add ghost" id="undo" hidden>Undo delete</button></div>
+ </div>
+
+
+</form>
+<section class="posv" aria-label="POS receipt preview"><div class="pvh"><div><h3>80 mm POS receipt</h3><p>This is exactly what prints on the roll. Each copy prints as its own slip, sized to fit, so the printer cuts between them.</p></div><div class="cps" id="cps">Print: <label><input type="checkbox" value="OFFICE COPY"> Office</label><label><input type="checkbox" value="PARTY COPY"> Party</label></div></div><div class="roll" id="posprev"></div></section>
+<section class="reg" id="reg" aria-label="Pass register"><div class="rh"><div><h3>Pass register</h3><p id="regsrc">Every pass is recorded here when you print it, press Save this pass, or start a new pass.</p></div><div class="tools"><button type="button" id="regsave">Save this pass</button><button type="button" class="ghost" id="regcsv">Download spreadsheet</button><button type="button" class="ghost" id="regcopy">Copy for Excel</button></div></div>
+<div class="rf"><input id="regq" type="search" placeholder="Search party, vehicle, pass no. or broker" aria-label="Search the register"><label>From <input id="regfrom" type="date"></label><label>To <input id="regto" type="date"></label></div>
+<div class="rs" id="regsum"></div>
+<div class="scroll"><table class="rt"><thead><tr><th>Date</th><th>Pass no.</th><th>Vehicle</th><th>Party</th><th>Broker</th><th class="num">Bags</th><th class="num">QTS</th><th class="num">Final ₹</th><th></th></tr></thead><tbody id="regrows"></tbody></table></div>
+<p class="rmsg" id="regmsg" role="status"></p></section>
+<style id="pgsz">@page pos{size:80mm 200mm;margin:0}</style>
+<div id="copies" aria-hidden="true"></div>
+<div id="pos" aria-hidden="true"></div>
+<section class="pv"><h3>Printed format</h3><p>A two-per-A4 version (Office and Party). Ctrl+P prints the large pass above, one per page.</p><div id="print"></div></section>
+
+<script>
+{
+const F=[
+ ['party','Issued to (party)'],['paddr','Party address'],
+ ['broker','Broker name','wide']
+];
+const $=id=>document.getElementById(id);
+$('fields').innerHTML=F.map(([id,l,c])=>`<label class="f ${c||''}"><span>${l}</span><input id="${id}"${id=='ret'?' type="date"':''}></label>`).join('');
+const DEF={normal:26,basmati:30,hamali:17.5};
+const TYPES=[['normal','Normal rice'],['basmati','Basmati rice']];
+let KG={...DEF};try{Object.assign(KG,JSON.parse(localStorage.getItem('vt-bagkg'))||{})}catch(e){}
+const SAMPLES=[
+ {no:'01',veh:'TS 07 UB 4521',party:'Sri Lakshmi Kirana Stores',paddr:'Dilsukhnagar, Hyderabad',broker:'Ramesh Gupta',items:[['basmati','India Gate',200,'9500'],['normal','Sona Masoori',150,'4200']]},
+ {no:'02',veh:'TS 08 EK 7712',party:'Balaji Super Market',paddr:'LB Nagar, Hyderabad',broker:'Srinivas Reddy',items:[['normal','Sona Masoori',80,'4350'],['normal','HMT',40,'4800'],['basmati','Daawat',25,'9800']]},
+ {no:'03',veh:'AP 29 TA 3308',party:'Annapurna Hotel',paddr:'Vanasthalipuram, Hyderabad',broker:'',items:[['normal','Kurnool Sona',60,'4100']]}];
+let si=0;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹ '+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const f=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+const row=(d=['normal','','',''])=>`<tr><td class="n"></td><td><select aria-label="Rice type">${TYPES.map(([v,l])=>`<option value="${v}"${d[0]==v?' selected':''}>${l}</option>`).join('')}</select></td><td><input aria-label="Rice brand" value="${esc(d[1])}"></td><td class="u"></td><td class="q"><input aria-label="Number of bags" inputmode="numeric" value="${esc(d[2])}"></td><td class="w"></td><td class="r"><input aria-label="Rate per QTS" inputmode="decimal" value="${esc(d[3])}"></td><td class="x"><button type="button" aria-label="Delete this item">Delete</button></td></tr>`;
+const vals=tr=>[...tr.querySelectorAll('select,input')].map(x=>x.value);
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+function calc(){
+ const rs=[...$('rows').rows];let t=0,w=0;
+ let am=0;rs.forEach((r,i)=>{r.cells[0].textContent=i+1;const kg=KG[r.querySelector('select').value]||0,b=parseFloat(r.cells[4].querySelector('input').value)||0,k=b*kg;t+=b;w+=k;am+=k/100*(parseFloat(r.cells[6].querySelector('input').value)||0);r.cells[3].textContent=kg||'';r.cells[5].textContent=k?f(k/100):''});
+ $('tot').textContent=f(t)+' bags';$('wt').textContent=f(w/100)+' QTS';$('mt').textContent='';
+ const hm=w/100*(KG.hamali||0);$('amt').textContent=inr(am);$('hamL').textContent='Hamali amount';$('hn').textContent=rs.length+1;$('hq').textContent=w?f(w/100):'';$('hr').textContent=w?inr(hm):'';$('ham').textContent=inr(hm);$('fin').textContent=inr(am+hm);$('pre').textContent=pre();renderPrint();buildCopies();buildPOS();
+}
+const BANNER='';
+const pre=()=>'';
+const fd=v=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||'');return m?`${m[3]}-${m[2]}-${m[1]}`:''};
+function renderPrint(){
+ const g=id=>esc($(id).value),rs=[...$('rows').rows],ret=false;
+ let tb=0,tq=0;
+ const lines=rs.map((r,i)=>{const t=r.querySelector('select'),kg=KG[t.value]||0,b=parseFloat(r.cells[4].querySelector('input').value)||0,rate=r.cells[6].querySelector('input').value,br=r.cells[2].querySelector('input').value;tb+=b;tq+=b*kg/100;
+  return `<tr><td class="c">${i+1}</td><td>${esc(t.options[t.selectedIndex].text)}</td><td>${esc(br)}</td><td class="num">${kg}</td><td class="num">${b?f(b):''}</td><td class="num">${b?f(b*kg/100):''}</td><td class="num">${esc(rate)}</td></tr>`});
+ while(lines.length<6)lines.push('<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>');
+ const one=cp=>`<div class="pp"><div class="bl">RADHA SOAMI<br>Hari <span class="om" role="img" aria-label="Om"><svg viewBox="79 -992 891 980" aria-hidden="true"><path transform="scale(1,-1)" d="M535 950Q535 968 546.5 980.0Q558 992 576 992Q594 992 606.0 979.5Q618 967 618 950Q618 932 606.0 920.0Q594 908 576 908Q558 908 546.5 920.0Q535 932 535 950ZM372 920H440Q440 891 455.5 865.0Q471 839 501.5 822.5Q532 806 576 806Q619 806 649.5 822.5Q680 839 695.5 865.0Q711 891 711 920H779Q779 871 756.0 831.0Q733 791 687.5 767.5Q642 744 576 744Q510 744 464.0 767.5Q418 791 395.0 831.0Q372 871 372 920ZM970 439V303Q970 164 909.0 94.5Q848 25 716 25Q676 25 618 35V105Q668 97 702 97Q806 97 847.5 148.5Q889 200 889 305V449Q889 530 863.0 572.5Q837 615 775 615Q717 615 691.0 580.5Q665 546 665 488Q665 390 622.0 348.0Q579 306 484 306H482Q506 264 506 211Q506 121 449.5 66.5Q393 12 301 12Q236 12 185.5 37.5Q135 63 107.0 109.0Q79 155 79 215H158Q158 158 196.5 121.0Q235 84 296 84Q357 84 392.5 121.0Q428 158 428 219Q428 271 393.0 310.0Q358 349 287 349H248V420H287Q349 420 383.0 455.0Q417 490 417 538Q417 595 381.5 628.5Q346 662 292 662Q237 662 201.0 631.0Q165 600 165 548H87Q87 632 144.5 682.5Q202 733 293 733Q382 733 438.0 682.5Q494 632 494 549Q494 488 462.5 445.0Q431 402 371 388V385Q396 380 412 372H472Q530 372 558.5 398.0Q587 424 587 489Q587 583 631.0 634.5Q675 686 775 686Q879 686 924.5 624.0Q970 562 970 439Z"/></svg></span> Shanthi</div>
+ <div class="tt"><span>GATE PASS</span><span class="cp">${cp}</span></div>
+ <table class="meta"><tr><td>Gate pass no.</td><td class="big">${esc(pre())}${g('no')}</td><td>Date</td><td>${fd($('date').value)}</td></tr>
+ <tr><td>Vehicle no.</td><td class="big">${g('veh').toUpperCase()}</td><td>Broker</td><td>${g('broker')}</td></tr>
+ <tr><td>Party</td><td colspan="3">${g('party')}${g('paddr')?', '+g('paddr'):''}</td></tr>${ret?`<tr><td>Return by</td><td colspan="3">${fd($('ret').value)}</td></tr>`:''}</table>
+ <div class="grow"><table class="it"><thead><tr><th class="c">S.No</th><th>Rice type</th><th>Brand</th><th class="num">Bag (kg)</th><th class="num">Bags</th><th class="num">QTS</th><th class="num">Rate/QTS ₹</th></tr></thead><tbody>${lines.join('')}</tbody>
+ <tfoot><tr><td></td><td>Total</td><td></td><td></td><td class="num">${f(tb)}</td><td class="num">${f(tq)}</td><td></td></tr></tfoot></table></div>
+</div>`;
+ $('print').innerHTML=one('OFFICE COPY')+'<div class="cut"><span>cut here</span></div>'+one('PARTY COPY');
+}
+function kind(){}
+const W1='Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen'.split(' '),WT=',,Twenty,Thirty,Forty,Fifty,Sixty,Seventy,Eighty,Ninety'.split(',');
+const w2=n=>n<20?W1[n]:WT[Math.floor(n/10)]+(n%10?' '+W1[n%10]:'');
+const w3=n=>[Math.floor(n/100)?W1[Math.floor(n/100)]+' Hundred':'',n%100?w2(n%100):''].filter(Boolean).join(' ');
+function words(x){const r=Math.round(x*100);let rs=Math.floor(r/100);const ps=r%100,pt=[];
+ [[1e7,'Crore'],[1e5,'Lakh'],[1e3,'Thousand']].forEach(([d,l])=>{const q=Math.floor(rs/d);if(q){pt.push((q<1000?w3(q):q.toLocaleString('en-IN'))+' '+l);rs%=d}});
+ if(rs)pt.push(w3(rs));return 'Rupees '+(pt.length?pt.join(' '):'Zero')+(ps?' and '+w2(ps)+' Paise':'')+' Only'}
+const n2=n=>n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+let CPS=['OFFICE COPY','PARTY COPY'];try{const c=JSON.parse(localStorage.getItem('vt-poscp'));if(Array.isArray(c)){const k=c.filter(x=>x!='SECURITY COPY');if(k.length)CPS=k}}catch(e){}
+document.querySelectorAll('#cps input').forEach(i=>{i.checked=CPS.includes(i.value);i.addEventListener('change',()=>{const c=[...document.querySelectorAll('#cps input:checked')].map(x=>x.value);if(!c.length){i.checked=true;return}CPS=c;try{localStorage.setItem('vt-poscp',JSON.stringify(c))}catch(e){}buildPOS()})});
+function buildPOS(){
+ const g=id=>esc($(id).value.trim()),rs=[...$('rows').rows];let tb=0,tq=0,am=0,k=0;
+ const items=rs.map(r=>{const t=r.querySelector('select'),kg=KG[t.value]||0,br=r.cells[2].querySelector('input').value.trim(),b=parseFloat(r.cells[4].querySelector('input').value)||0,rate=parseFloat(r.cells[6].querySelector('input').value)||0,q=b*kg/100,a=q*rate;
+  if(!b&&!br)return '';k++;tb+=b;tq+=q;am+=a;
+  return `<div class="it"><div class="a">${k}. ${esc(t.options[t.selectedIndex].text)}${br?' · '+esc(br):''}</div><div class="b"><span>${f(b)} bags × ${kg} kg = ${f(q)} QTS${rate?' @ '+f(rate):''}</span><b>${rate?n2(a):''}</b></div></div>`}).join('');
+ const hm=tq*(KG.hamali||0),fin=am+hm,now=new Date(),tm=now.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+ const one=cp=>`<div class="rc"><div class="c"><div class="bl">RADHA SOAMI<br>Hari <span class="om" role="img" aria-label="Om"><svg viewBox="79 -992 891 980" aria-hidden="true"><path transform="scale(1,-1)" d="M535 950Q535 968 546.5 980.0Q558 992 576 992Q594 992 606.0 979.5Q618 967 618 950Q618 932 606.0 920.0Q594 908 576 908Q558 908 546.5 920.0Q535 932 535 950ZM372 920H440Q440 891 455.5 865.0Q471 839 501.5 822.5Q532 806 576 806Q619 806 649.5 822.5Q680 839 695.5 865.0Q711 891 711 920H779Q779 871 756.0 831.0Q733 791 687.5 767.5Q642 744 576 744Q510 744 464.0 767.5Q418 791 395.0 831.0Q372 871 372 920ZM970 439V303Q970 164 909.0 94.5Q848 25 716 25Q676 25 618 35V105Q668 97 702 97Q806 97 847.5 148.5Q889 200 889 305V449Q889 530 863.0 572.5Q837 615 775 615Q717 615 691.0 580.5Q665 546 665 488Q665 390 622.0 348.0Q579 306 484 306H482Q506 264 506 211Q506 121 449.5 66.5Q393 12 301 12Q236 12 185.5 37.5Q135 63 107.0 109.0Q79 155 79 215H158Q158 158 196.5 121.0Q235 84 296 84Q357 84 392.5 121.0Q428 158 428 219Q428 271 393.0 310.0Q358 349 287 349H248V420H287Q349 420 383.0 455.0Q417 490 417 538Q417 595 381.5 628.5Q346 662 292 662Q237 662 201.0 631.0Q165 600 165 548H87Q87 632 144.5 682.5Q202 733 293 733Q382 733 438.0 682.5Q494 632 494 549Q494 488 462.5 445.0Q431 402 371 388V385Q396 380 412 372H472Q530 372 558.5 398.0Q587 424 587 489Q587 583 631.0 634.5Q675 686 775 686Q879 686 924.5 624.0Q970 562 970 439Z"/></svg></span> Shanthi</div><b class="nm">M/s. VINAYAKA TRADERS</b><div class="tg">Rice Wholesale &amp; Retail Merchants</div><div class="ad">H.No. 8-8-610/1, Shop No. 1 &amp; 2, Srinivasa Nagar Colony, Lingojiguda (Vill.), Saroornagar Mdl., R. R. Dist, Hyd - 500035, TG.</div></div>
+ <div class="ttl"><span>RICE GATE PASS</span><span>${cp}</span></div>
+ <div class="two"><div><small>Pass no.</small><b class="lg">${g('no')||'&nbsp;'}</b></div><div class="rt"><small>Date</small><b>${fd($('date').value)}</b></div></div>
+ <div class="vb"><small>VEHICLE NO.</small><b>${g('veh').toUpperCase()||'&nbsp;'}</b></div>
+ <div class="kv"><span>Party</span><b>${g('party')}</b>${g('paddr')?`<span>Address</span><b>${g('paddr')}</b>`:''}${g('broker')?`<span>Broker</span><b>${g('broker')}</b>`:''}</div>
+ <hr class="s"><div class="ih"><span>ITEM</span><span>AMOUNT ₹</span></div>
+ ${items||'<div class="emp">No rice items yet</div>'}
+ ${tq?`<div class="it"><div class="a">Hamali</div><div class="b"><span>${f(tq)} QTS</span><b>${n2(hm)}</b></div></div>`:''}
+ <hr><div class="tr"><span>Total bags</span><b>${f(tb)}</b></div><div class="tr"><span>Total weight</span><b>${f(tq)} QTS (${f(tq*100)} kg)</b></div>
+ <div class="tr"><span>Rice amount</span><b>${n2(am)}</b></div><div class="tr"><span>Hamali</span><b>${n2(hm)}</b></div>
+ <div class="fin"><span>FINAL AMOUNT</span><span>₹ ${n2(fin)}</span></div>
+ ${fin?`<div class="wd">${words(fin)}</div>`:''}
+ <div class="ft">Printed ${fd(today())} ${tm}</div></div>`;
+ $('pos').innerHTML=CPS.map(one).join('');
+ const pv=$('posprev');pv.innerHTML=one(CPS[0]);
+ const h=pv.firstElementChild.offsetHeight;if(h)$('pgsz').textContent=`@page pos{size:80mm ${Math.ceil(h*25.4/96)+6}mm;margin:0}`;
+}
+addEventListener('beforeprint',()=>{buildPOS();const h=$('pass').offsetHeight,w=$('pass').offsetWidth;if(h&&w){const pw=718,ph=1030;document.documentElement.style.setProperty('--fit',(Math.min(1,ph/(h*Math.min(1,pw/w)))).toFixed(3))}});
+function buildCopies(){
+ const src=$('pass'),box=$('copies');box.innerHTML='';
+ const sv=[...src.querySelectorAll('input,select')];
+ ['Office copy','Party copy'].forEach((name,k)=>{
+  const c=src.cloneNode(true);if(k)c.classList.add('bw');const cv=[...c.querySelectorAll('input,select')];
+  cv.forEach((el,i)=>{const o=sv[i];if(el.tagName=='SELECT'){if(o.id=='copy'){el.innerHTML=`<option selected>${name}</option>`}else{[...el.options].forEach(op=>{op.toggleAttribute('selected',op.value==o.value)})}}else{el.setAttribute('value',o.value)}el.setAttribute('tabindex','-1')});
+  c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));c.removeAttribute('id');
+  c.querySelectorAll('.rowtools,td.x,th.x').forEach(e=>e.remove());
+  box.appendChild(c);
+ });
+}
+function save(){try{const o={};document.querySelectorAll('#pass input[id],#copy').forEach(e=>o[e.id]=e.value);o.items=[...$('rows').rows].map(vals);localStorage.setItem('vt-gatepass-final2',JSON.stringify(o))}catch(e){}}
+function load(o,keepHead){
+ document.querySelectorAll('#pass input[id]').forEach(e=>{if(!(keepHead&&['addr','ph','tax'].includes(e.id)))e.value=o[e.id]??''});
+ if(!o.date)$('date').value=today();
+ const it=o.items&&o.items.length?o.items:[['normal'],['basmati']];
+ $('rows').innerHTML=it.map(row).join('');calc();kind();
+}
+let st=null;try{st=JSON.parse(localStorage.getItem('vt-gatepass-final2'))}catch(e){}
+const FRESH={no:'01',items:[['normal'],['basmati']]};
+const filled=o=>o&&(o.party||o.veh||(o.items||[]).some(r=>r[1]||r[2]));
+load(filled(st)?st:FRESH);save();
+$('pass').addEventListener('input',()=>{calc();save()});
+$('pass').addEventListener('change',()=>{kind();calc();save()});
+$('pass').addEventListener('submit',e=>e.preventDefault());
+const gone=[];
+$('rows').addEventListener('click',e=>{const b=e.target.closest('td.x button');if(!b)return;const tr=b.closest('tr');gone.push({i:tr.sectionRowIndex,d:vals(tr)});tr.remove();$('undo').hidden=false;calc();save()});
+$('undo').onclick=()=>{const g=gone.pop();if(!g)return;const t=$('rows'),ref=t.rows[g.i];ref?ref.insertAdjacentHTML('beforebegin',row(g.d)):t.insertAdjacentHTML('beforeend',row(g.d));$('undo').hidden=!gone.length;calc();save()};
+$('addrow').onclick=()=>{$('rows').insertAdjacentHTML('beforeend',row());calc();save()};
+let PSZ='pos';try{PSZ=localStorage.getItem('vt-psz')||'pos'}catch(e){}
+const setPsz=v=>{PSZ=v;document.body.classList.toggle('pos',v=='pos');const r=document.querySelector(`[name=psz][value=${v}]`);if(r)r.checked=true;try{localStorage.setItem('vt-psz',v)}catch(e){}buildPOS()};setPsz(PSZ);
+document.querySelectorAll('[name=psz]').forEach(r=>r.addEventListener('change',()=>setPsz(r.value)));
+const nextNo=v=>{const n=parseInt(String(v).replace(/\D/g,''),10);return String(n>0?n+1:1).padStart(2,'0')};
+$('prn').onclick=()=>{try{print()}catch(e){}};if(window.top!==window)$('prn').hidden=true;
+$('blank').onclick=()=>{const n=nextNo($('no').value);load({items:[['normal'],['basmati']]},true);$('no').value=n;save()};
+const showKg=()=>{$('kgN').value=KG.normal;$('kgB').value=KG.basmati;$('kgH').value=KG.hamali};
+$('edit').onclick=()=>{showKg();$('settings').hidden=!$('settings').hidden;if(!$('settings').hidden)$('kgN').focus()};
+$('kgCancel').onclick=()=>{$('settings').hidden=true};
+$('kgReset').onclick=()=>{KG={...DEF};showKg()};
+$('settings').addEventListener('submit',e=>{e.preventDefault();const n=parseFloat($('kgN').value),b=parseFloat($('kgB').value),h=parseFloat($('kgH').value);if(!(n>0&&b>0&&h>=0)){$('kgMsg').textContent='Enter a weight above 0 for both rice types, and a hamali rate.';return}KG={normal:n,basmati:b,hamali:h};try{localStorage.setItem('vt-bagkg',JSON.stringify(KG))}catch(e){}$('kgMsg').textContent='';$('settings').hidden=true;calc()});
+
+/* ---- pass register ---- */
+const REG={db:null,rows:[],last:{}};
+const lsGet=()=>{try{const a=JSON.parse(localStorage.getItem('vt-register'));return Array.isArray(a)?a:[]}catch(e){return []}};
+const lsPut=a=>{try{localStorage.setItem('vt-register',JSON.stringify(a))}catch(e){}};
+const msg=t=>{$('regmsg').textContent=t};
+function snapshot(){
+ const items=[...$('rows').rows].map(vals).filter(r=>r[1]||parseFloat(r[2]));
+ const o={no:$('no').value.trim(),date:$('date').value,veh:$('veh').value.trim().toUpperCase(),party:$('party').value.trim(),paddr:$('paddr').value.trim(),broker:$('broker').value.trim(),items};
+ if(!o.no||!(o.party||o.veh||items.length))return null;
+ let bags=0,qts=0,rice=0;items.forEach(([t,,b,r])=>{const q=(parseFloat(b)||0)*(KG[t]||0)/100;bags+=parseFloat(b)||0;qts+=q;rice+=q*(parseFloat(r)||0)});
+ const ham=qts*(KG.hamali||0);
+ return Object.assign(o,{kg:{normal:KG.normal,basmati:KG.basmati,hamali:KG.hamali},bags,qts:Math.round(qts*100)/100,rice:Math.round(rice*100)/100,hamali:Math.round(ham*100)/100,final:Math.round((rice+ham)*100)/100,id:'p'+(o.date||'nodate').replace(/\D/g,'')+'_'+o.no.replace(/[^\w-]/g,'')});
+}
+function localSave(o){const a=lsGet().filter(x=>x.id!==o.id);a.push(o);lsPut(a);if(!REG.db){REG.rows=a;renderReg()}}
+async function record(why){
+ const o=snapshot();if(!o){if(why=='button')msg('Add a pass number and some details first.');return}
+ const key=JSON.stringify(o);if(REG.last[o.id]===key&&why!='button')return;REG.last[o.id]=key;
+ o.savedAt=new Date().toISOString();
+ if(REG.db){try{await REG.db.doc('passes/'+o.id).set(o);msg(`Pass ${o.no} saved to the register.`)}catch(e){localSave(o);msg(`Pass ${o.no} saved in this browser only (online save failed).`)}}
+ else{localSave(o);msg(`Pass ${o.no} saved to the register.`)}
+}
+const inRange=r=>{const f=$('regfrom').value,t=$('regto').value;return(!f||r.date>=f)&&(!t||r.date<=t)};
+function shown(){const q=$('regq').value.trim().toLowerCase();return REG.rows.filter(r=>inRange(r)&&(!q||[r.no,r.veh,r.party,r.broker,r.paddr].join(' ').toLowerCase().includes(q))).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(parseInt(b.no)||0)-(parseInt(a.no)||0))}
+function renderReg(){
+ const rs=shown();let tb=0,tq=0,tf=0;rs.forEach(r=>{tb+=r.bags||0;tq+=r.qts||0;tf+=r.final||0});
+ $('regsum').innerHTML=`<span><b>${rs.length}</b> passes</span><span><b>${f(tb)}</b> bags</span><span><b>${f(tq)}</b> QTS</span><span><b>${inr(tf)}</b> total</span>`;
+ $('regrows').innerHTML=rs.length?rs.map(r=>`<tr data-id="${esc(r.id)}"><td>${fd(r.date)}</td><td>${esc(r.no)}</td><td>${esc(r.veh)}</td><td>${esc(r.party)}</td><td>${esc(r.broker)}</td><td class="num">${f(r.bags||0)}</td><td class="num">${f(r.qts||0)}</td><td class="num">${inr(r.final||0)}</td><td class="ac"><button type="button" class="ghost op">Open</button><button type="button" class="del">Delete</button></td></tr>`).join(''):`<tr class="em"><td colspan="9">${REG.rows.length?'No passes match your search.':'No passes yet. They appear here as you print or save them.'}</td></tr>`;
+}
+$('regrows').addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;const id=b.closest('tr').dataset.id,r=REG.rows.find(x=>x.id==id);if(!r)return;
+ if(b.classList.contains('op')){load({no:r.no,date:r.date,veh:r.veh,party:r.party,paddr:r.paddr,broker:r.broker,items:r.items});save();REG.last[r.id]=JSON.stringify(snapshot());scrollTo({top:0,behavior:'smooth'});msg(`Pass ${r.no} opened. Edit and print it again if needed.`);return}
+ if(b.dataset.sure!='1'){b.dataset.sure='1';b.textContent='Confirm delete';setTimeout(()=>{if(b.isConnected){b.dataset.sure='';b.textContent='Delete'}},4000);return}
+ if(REG.db){try{await REG.db.doc('passes/'+id).delete()}catch(err){msg('Could not delete. Try again.');return}}
+ else{lsPut(lsGet().filter(x=>x.id!==id));REG.rows=lsGet();renderReg()}
+ delete REG.last[id];msg(`Pass ${r.no} deleted from the register.`);
+});
+['regq','regfrom','regto'].forEach(id=>$(id).addEventListener('input',renderReg));
+const itemText=r=>(r.items||[]).map(([t,br,b,rt])=>`${t=='basmati'?'Basmati':'Normal'} ${br||''} ${b} bags @ ${rt}`.replace(/\s+/g,' ')).join('; ');
+function table(){const H=['Date','Pass no.','Vehicle','Party','Address','Broker','Items','Bags','QTS','Rice amount','Hamali','Final amount','Saved at'];
+ return [H,...shown().map(r=>[fd(r.date),r.no,r.veh,r.party,r.paddr,r.broker,itemText(r),r.bags,r.qts,r.rice,r.hamali,r.final,(r.savedAt||'').replace('T',' ').slice(0,16)])]}
+$('regcsv').onclick=async()=>{
+ const csv='﻿'+table().map(r=>r.map(v=>{v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(',')).join('\r\n'),name=`Gate pass register ${fd(today())}.csv`;
+ let dl=null;try{dl=window.claude&&claude.use?await claude.use('downloads'):null}catch(e){}
+ if(dl){try{await dl.save({filename:name,data:csv});msg('Spreadsheet downloaded.')}catch(e){msg('Download was cancelled or blocked. Use Copy for Excel instead.')}return}
+ try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=name;document.body.appendChild(a);a.click();a.remove();msg('Spreadsheet downloaded.')}catch(e){msg('Download is blocked here. Use Copy for Excel instead.')}
+};
+$('regcopy').onclick=async()=>{const tsv=table().map(r=>r.map(v=>String(v??'').replace(/[\t\n]/g,' ')).join('\t')).join('\n');try{await navigator.clipboard.writeText(tsv);msg('Copied. Paste it into Excel or Google Sheets.')}catch(e){msg('Copy was blocked by the browser.')}};
+$('regsave').onclick=()=>record('button');
+addEventListener('beforeprint',()=>record('print'));
+const oldBlank=$('blank').onclick;
+$('blank').onclick=async()=>{await record('new');const top=Math.max(0,...REG.rows.map(r=>parseInt(r.no)||0),parseInt($('no').value)||0);oldBlank();$('no').value=String(top+1).padStart(2,'0');calc();save()};
+REG.rows=lsGet();renderReg();
+(async()=>{let db=null;try{db=window.claude&&claude.use?await claude.use('db'):null}catch(e){}
+ if(!db){$('regsrc').textContent='Every pass is recorded here when you print it, press Save this pass, or start a new pass. Saved in this browser on this computer only, so download the spreadsheet now and then as a backup.';return}
+ REG.db=db;$('regsrc').textContent='Every pass is recorded here when you print it, press Save this pass, or start a new pass. Saved online with this page, so it is there on any device where you open it.';
+ let moved=false;
+ db.collection('passes').onSnapshot(async s=>{REG.rows=s.docs.map(d=>d.data());renderReg();
+  if(!moved&&!s.metadata.fromCache){moved=true;const ids=new Set(REG.rows.map(r=>r.id)),loc=lsGet().filter(r=>!ids.has(r.id));
+   for(const r of loc){try{await db.doc('passes/'+r.id).set(r)}catch(e){return}}if(loc.length)msg(`${loc.length} earlier pass(es) moved into the online register.`);lsPut([])}
+ },()=>msg('Could not load the online register. New passes are kept in this browser for now.'));
+})();
+}
+</script>
+</body>
+</html>
